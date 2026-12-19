@@ -1,12 +1,12 @@
 # device_calendar_plus
 
-A Flutter plugin for reading and writing calendar events on **Android** and **iOS**.
+A Flutter plugin for reading and writing calendar events on **Android**, **iOS**, and **macOS**.
 
-A replacement for the unmaintained [device calendar](https://pub.dev/packages/device_calendar) plugin, built for [Bullet](https://bullet.to): a cleaner Dart API, timezones that behave, and no `timezone` package tagging along. Getting EventKit and Android's Calendar Provider to agree on anything is a slog - this package handles it so your app doesn't have to.
+A replacement for the unmaintained [device calendar](https://pub.dev/packages/device_calendar) plugin, originally built for [Bullet](https://bullet.to) and maintained in this fork by [ClosedHarmony](https://github.com/ClosedHarmony): a cleaner Dart API, timezones that behave, and no `timezone` package tagging along. Getting EventKit and Android's Calendar Provider to agree on anything is a slog - this package handles it so your app doesn't have to.
 
 [![pub package](https://img.shields.io/pub/v/device_calendar_plus.svg)](https://pub.dev/packages/device_calendar_plus)
 [![pub points](https://img.shields.io/pub/points/device_calendar_plus)](https://pub.dev/packages/device_calendar_plus/score)
-[![platforms](https://img.shields.io/badge/platforms-android%20%7C%20ios-blue.svg)](#)
+[![platforms](https://img.shields.io/badge/platforms-android%20%7C%20ios%20%7C%20macos-blue.svg)](#)
 [![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Built for [Bullet](https://bullet.to), a calmer task + notes + calendar app, and running in production there.
@@ -21,7 +21,7 @@ Built for [Bullet](https://bullet.to), a calmer task + notes + calendar app, and
 - **Native UI** - open the OS event viewer/editor, or a pre-filled create screen
 - **All-day & timezones** - floating dates and sane local-time behaviour
 
-## One API, both platforms
+## One API, three native platforms
 
 The shared API exposes only what works the same on Android and iOS. Where the platforms naturally disagree, Android is conformed to iOS, which sets the contract. What one platform genuinely can't do never shows up as a shared field that quietly does nothing there.
 
@@ -35,6 +35,7 @@ It's best-effort, and honest about the gaps. A few platform realities can't be s
 | ----------- | -------------- | ---------------------- |
 | **Android** | **minSdk 24+** | **target/compile 35**  |
 | **iOS**     | **iOS 13+**    | Latest Xcode / iOS SDK |
+| **macOS**   | **macOS 10.15+** | Latest Xcode / macOS SDK |
 
 ## Install
 
@@ -148,13 +149,22 @@ try {
 - [Native UI](doc/native-ui.md) - view, edit, and create modals
 - [Platform-only options](doc/platform-options.md) - `android:` / `ios:` fields, Android event status and attendees
 
+## Platform boundaries
+
+The Android, iOS, and macOS implementations read and write the native device calendar. macOS uses EventKit and supports calendar permissions, sources, calendar CRUD, event CRUD, recurrence, reminders, attendees, availability, and time zones. macOS does not expose the iOS-style event modal and reports 
+ot_supported` for those modal methods.
+
+Windows, Linux, Web, and OpenHarmony do not share one native calendar database API with these platforms. They are intentionally not reported as native implementations by this package. ICS export and CalDAV adapters can be added without weakening the native API contract.
+
+This repository is maintained by ClosedHarmony as a fork of [bullet-to/device_calendar_plus](https://github.com/bullet-to/device_calendar_plus). The original MIT license and copyright notice remain in [LICENSE](LICENSE).
+
 ## Contributing
 
 Pull requests are closed. Keeping the API surface and the iOS/Android parity consistent works best with a single hand on the wheel. Bug reports and feature requests are very welcome though, so open an issue and let's chat. :)
 
 ## License
 
-MIT © 2025 Bullet. See [LICENSE](LICENSE).
+MIT © 2025 Bullet. Fork maintenance and additional implementations © 2026 ClosedHarmony. See [LICENSE](LICENSE).
 
 ---
 

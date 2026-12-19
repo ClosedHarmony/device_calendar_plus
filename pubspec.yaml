@@ -10,6 +10,7 @@ workspace:
   - packages/device_calendar_plus_platform_interface
   - packages/device_calendar_plus_android
   - packages/device_calendar_plus_ios
+  - packages/device_calendar_plus_macos
   - packages/device_calendar_plus/example
 
 dev_dependencies:

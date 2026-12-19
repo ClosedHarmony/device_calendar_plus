@@ -1,0 +1,28 @@
+name: device_calendar_plus_macos
+description: macOS EventKit implementation of device_calendar_plus, maintained by ClosedHarmony.
+version: 0.13.0
+repository: https://github.com/ClosedHarmony/device_calendar_plus
+issue_tracker: https://github.com/ClosedHarmony/device_calendar_plus/issues
+resolution: workspace
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  device_calendar_plus_platform_interface: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    implements: device_calendar_plus
+    platforms:
+      macos:
+        pluginClass: DeviceCalendarPlusMacosPlugin
+        dartPluginClass: DeviceCalendarPlusMacos

@@ -1,8 +1,8 @@
 name: device_calendar_plus
-description: A modern, maintained Flutter plugin for reading and writing device calendar events on Android and iOS.
-version: 0.12.0
-repository: https://github.com/bullet-to/device_calendar_plus
-issue_tracker: https://github.com/bullet-to/device_calendar_plus/issues
+description: A modern, maintained Flutter plugin for reading and writing device calendar events on Android, iOS, and macOS.
+version: 0.13.0
+repository: https://github.com/ClosedHarmony/device_calendar_plus
+issue_tracker: https://github.com/ClosedHarmony/device_calendar_plus/issues
 
 resolution: workspace
 
@@ -23,6 +23,7 @@ dependencies:
   device_calendar_plus_platform_interface: ^0.10.0
   device_calendar_plus_android: ^0.11.0
   device_calendar_plus_ios: ^0.11.0
+  device_calendar_plus_macos: ^0.13.0
 
 dev_dependencies:
   flutter_test:
@@ -41,6 +42,8 @@ flutter:
         default_package: device_calendar_plus_android
       ios:
         default_package: device_calendar_plus_ios
+      macos:
+        default_package: device_calendar_plus_macos
 
   # To add assets to your package, add an assets section, like this:
   # assets:

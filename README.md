@@ -1,6 +1,6 @@
 # device_calendar_plus
 
-A modern, federated Flutter plugin for reading and writing device calendar events on Android and iOS.
+A modern, federated Flutter plugin for reading and writing device calendar events on Android, iOS, and macOS, with explicit export adapters for platforms without a unified local calendar database.
 
 > **Note:** This is the developer/contributor documentation. For plugin usage and API documentation, see the [device_calendar_plus package README](packages/device_calendar_plus/README.md).
 
@@ -27,6 +27,8 @@ device_calendar_plus/
 - **`device_calendar_plus_android`**: Android-specific implementation using Kotlin and the Android Calendar Provider API.
 
 - **`device_calendar_plus_ios`**: iOS-specific implementation using Swift and EventKit.
+
+- **`device_calendar_plus_macos`**: macOS-specific implementation using Swift and EventKit.
 
 - **`example/`**: Example app demonstrating plugin usage, also contains integration tests.
 
@@ -103,9 +105,15 @@ flutter devices
 
 This project is closed to outside pull requests. Bug reports and feature requests are welcome - please open an issue. See [CONTRIBUTING.md](CONTRIBUTING.md) for the design philosophy and conventions.
 
+## Fork and additional work
+
+This repository is maintained by [ClosedHarmony](https://github.com/ClosedHarmony) as a fork of [bullet-to/device_calendar_plus](https://github.com/bullet-to/device_calendar_plus). The original MIT license and copyright notice are retained in [LICENSE](LICENSE). The Android and iOS foundations, Dart API, and existing documentation remain derived from the upstream project. Changes in this fork add macOS support and platform-specific export adapters while preserving upstream attribution.
+
 ## 📄 License
 
 MIT © 2025 Bullet
+
+Fork maintenance and additional implementations © 2026 ClosedHarmony
 
 See [LICENSE](LICENSE) for details.
 
