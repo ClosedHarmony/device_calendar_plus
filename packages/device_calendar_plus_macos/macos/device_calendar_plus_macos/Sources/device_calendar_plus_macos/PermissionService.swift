@@ -57,7 +57,7 @@ class PermissionService {
 
   private func missingDescriptionError(_ title: String, keys: [String]) -> PermissionError {
     var errorMessage = "\(title) not declared in Info.plist.\n\n"
-    errorMessage += "Add the following to ios/Runner/Info.plist:"
+    errorMessage += "Add the following to the macOS app Info.plist:"
     for key in keys {
       errorMessage += "\n<key>\(key)</key>"
       errorMessage += "\n<string>\(PermissionService.descriptionExamples[key] ?? "")</string>"

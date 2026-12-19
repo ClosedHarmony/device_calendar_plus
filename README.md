@@ -30,6 +30,8 @@ device_calendar_plus/
 
 - **`device_calendar_plus_macos`**: macOS-specific implementation using Swift and EventKit.
 
+- **`device_calendar_plus_ics`**: RFC 5545 `.ics` export for Windows, Linux, Web, and other platforms without a shared native calendar database.
+
 - **`example/`**: Example app demonstrating plugin usage, also contains integration tests.
 
 ## 🚀 Getting Started
@@ -38,6 +40,7 @@ device_calendar_plus/
 
 - Flutter SDK (latest stable)
 - For iOS development: Xcode 15+
+- For macOS development: Xcode 15+ and macOS 10.15+
 - For Android development: Android Studio with Android SDK 24+
 
 **Optional (but recommended):**
