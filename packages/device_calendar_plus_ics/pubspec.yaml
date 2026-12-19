@@ -1,0 +1,16 @@
+name: device_calendar_plus_ics
+description: RFC 5545 ICS export adapter for device_calendar_plus.
+version: 0.13.0
+repository: https://github.com/ClosedHarmony/device_calendar_plus
+issue_tracker: https://github.com/ClosedHarmony/device_calendar_plus/issues
+resolution: workspace
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  device_calendar_plus: ^0.13.0
+
+dev_dependencies:
+  test: ^1.25.0
+
